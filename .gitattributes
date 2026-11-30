@@ -1,0 +1,6 @@
+# Normalize line endings for all text files
+* text=auto eol=lf
+
+# Explicit overrides for Windows scripts
+*.cmd text eol=crlf
+*.bat text eol=crlf

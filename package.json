@@ -1,0 +1,46 @@
+{
+  "name": "vector-sinuosity",
+  "version": "1.0.0",
+  "description": "A Vue 3 component for generating sinuous vector lines.",
+  "type": "module",
+  "main": "dist/vector-sinuosity.mjs",
+  "module": "dist/vector-sinuosity.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/vector-sinuosity.mjs",
+      "require": "./dist/vector-sinuosity.umd.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "build:web": "vue-tsc && vite build --mode web",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/tsconfig": "^0.8.1",
+    "happy-dom": "^21.0.4",
+    "sass": "^1.97.3",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.1.5"
+  },
+  "dependencies": {
+    "vue3-colorpicker": "^2.3.0"
+  }
+}

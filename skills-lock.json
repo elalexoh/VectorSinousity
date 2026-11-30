@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "scss-best-practices": {
+      "source": "mindrally/skills",
+      "sourceType": "github",
+      "computedHash": "699729dff09e50495891b6956cffdbd148724f8f4cd4668e91c0e3d5b37084ce"
+    },
+    "vue3-best-practices": {
+      "source": "eva813/vue3-skills",
+      "sourceType": "github",
+      "computedHash": "abae954eead72cf0a27ffcba747659b25fa6b601649b9303b2041ebb09b6bf8b"
+    }
+  }
+}
